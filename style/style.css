@@ -300,6 +300,8 @@ body {
   border-radius: 10px;
   cursor: pointer;
   border: 1px solid rgb(111, 121, 131);
+  margin-right: 10px;
+  margin-bottom: 25px;
 }
 /* end contact section */
 
